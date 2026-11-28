@@ -1,0 +1,6 @@
+Nov 28 10:12:01 server sshd[1021]: Failed password for root from 192.168.1.50 port 51234 ssh2
+Nov 28 10:12:04 server sshd[1022]: Failed password for root from 192.168.1.50 port 51238 ssh2
+Nov 28 10:12:07 server sshd[1023]: Failed password for admin from 192.168.1.50 port 51241 ssh2
+Nov 28 10:12:09 server sshd[1024]: Failed password for root from 192.168.1.50 port 51245 ssh2
+Nov 28 10:15:30 server sshd[1050]: Failed password for user1 from 10.0.0.12 port 44110 ssh2
+Nov 28 10:20:11 server sshd[1088]: Accepted password for analyst from 192.168.1.10 port 59001 ssh2
